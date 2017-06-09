@@ -19,8 +19,9 @@ You need to add:
 Persistence unit tells JPA how to connect to a database. You use file named persistence.xml to configure a persistence unit.   
 Elements   
 * persistence-unit has attributes:   
-name   
+name - use this name in the source code to get an entity manager for the persistence unit  
 transaction-type: specifies how the application works with entity managers. RESOURCE_LOCAL specifies that you will create and manage the entity managers yourself.   
 * provider: specifies the full class name of JPA PersistenceProvider class.   
-* exclude-unlisted classes: a flase value specifies that JPA uses all classes annotated as entities. Otherwise, you have to list each class you want JPA to use as an entity.   
-* property elements which configure the various JDBC connection parameters
+* exclude-unlisted classes: a false value specifies that JPA uses all classes annotated as entities. Otherwise, you have to list each class you want JPA to use as an entity.   
+* property elements which configure the various JDBC connection parameters   
+javax.persistence.schema-generation.database.action tells JPA what to do when application starts and encounters entities that don't already have corresponding tables in the database. Value of create tells JPA to create tables for the entities, as well as any tables necessary to create relationships between tables.
