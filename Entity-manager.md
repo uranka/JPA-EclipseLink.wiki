@@ -17,7 +17,7 @@ To use it
 ```java  
      EntityManager em = DBUtil.getEmFactory().createEntityManager();   
 ```  
-
+Entity manager is used to create, read, or write an entity. When an entity manager obtains a reference to an entity, that object is said to be *managed* by the entity manager. The set of managed entity instances within an entity manager at any given time is called its *persistence context*.
 
     
  
