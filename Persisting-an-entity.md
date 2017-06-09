@@ -3,4 +3,5 @@ Calling persist() method of entity manager is all that is required to initiate e
 ```java
 em.persist(customer);
 ```   
+If you aren't using Java EE server, you need to code database operations within a *transaction*. Then, if the transaction is successful, you can commit the changes to the database. If the transaction isn't successful, you can roll back any changes.   
 
