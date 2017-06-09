@@ -16,7 +16,7 @@ You need to add:
 * JPA library   
 * persistence unit
 ### Persistence unit configuration
-Persistence unit tells JPA how to connect to a database. You use file named persistence.xml to configure a persistence unit.   
+*Persistence unit* tells JPA how to connect to a database. You use file named *persistence.xml* to configure a persistence unit.   
 Elements   
 * persistence-unit has attributes:   
 name - use this name in the source code to get an entity manager for the persistence unit  
