@@ -1,0 +1,23 @@
+When you're using a full Java EE server, the server provides built-in entity managers for you.   
+When you aren't using a full Java EE server, JPA provides a class named EntityManagerFactory that you can use to get entity managers.   
+Entitity manager factories are thread safe.   
+Entity managers are not thread safe, so you need to request a new entity manager for each method where you need to access one.   
+Utility class to make it easy to get an EntityManagerFactory object for the specified persistence unit is DBUtil.    
+```java
+    public class DBUtil {
+    private static final EntityManagerFactory emf =
+            Persistence.createEntityManagerFactory("JPA-EclipseLink");
+    
+    public static EntityManagerFactory getEmFactory() {
+        return emf;
+    }
+}   
+```
+To use it   
+```java  
+     EntityManager em = DBUtil.getEmFactory().createEntityManager();   
+```  
+
+
+    
+ 
