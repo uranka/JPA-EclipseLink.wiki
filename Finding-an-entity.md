@@ -6,7 +6,7 @@ Find method can  throw IllegalArgumentException at runtime if the first paramete
 This code closes the entity mananger, even if the find method throws an exception:   
 ```java   
 public class CustomerDB {
-	public static Customer getUserById(long customerId) {
+	public static Customer getCustomerById(long customerId) {
 		EntityManager em = DBUtil.getEmFactory().createEntityManager();
 		try {
 			Customer customer = em.find(Customer.class, customerId);
