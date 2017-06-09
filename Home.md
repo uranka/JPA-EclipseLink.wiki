@@ -3,7 +3,7 @@ JPA (Java Persistence API) is an object-relational mapping specification that ma
 JPA can automatically:
 * create database tables based on relationship between business objects
 * convert between objects and rows in rel. database
-* perform joins to satisfy relationships between objects
+* perform joins to satisfy relationships between objects   
 Full Java EE servers provide their own implementation of JPA (Glassfish uses TopLink, WildFly uses Hibernate).
 When you use Tomcat, you choose the JPA implementation. This example uses EclipseLink.   
 ## Entities and the entity manager
