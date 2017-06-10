@@ -22,7 +22,12 @@ All customers are read from the database, set as request attribute customers. Re
 
 *action = update_customer*    
 
-*action = delete_customer* 
+*action = delete_customer*   
+
+
+*customer_for_update.jsp*   
+Update (submit dugme)---> doPost(),  /customers, action=update_customer   
+   
 
 
 
