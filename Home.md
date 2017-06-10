@@ -31,3 +31,4 @@ Read more:
 ### [Entity manager](https://github.com/uranka/JPA-EclipseLink/wiki/Entity-manager)   
 ### [Finding an entity](https://github.com/uranka/JPA-EclipseLink/wiki/Finding-an-entity)   
 ### [Persisting an entity](https://github.com/uranka/JPA-EclipseLink/wiki/Persisting-an-entity)
+### [How CustomersServlet works?](https://github.com/uranka/JPA-EclipseLink/wiki/How-CustomersServlet-works%3F)
